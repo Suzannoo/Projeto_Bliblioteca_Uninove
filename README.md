@@ -1,4 +1,4 @@
-# Suzzy Biblioteca — Sistema de Gerenciamento de Biblioteca
+# Biblioteca UNINOVE — Sistema de Gerenciamento de Biblioteca
 
 Sistema web para bibliotecas de pequeno e médio porte: controle de acervo, empréstimos, devoluções e relatórios.
 
